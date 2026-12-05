@@ -63,48 +63,48 @@ export function ExpertiseAndGlobal() {
       {/* 1. Workforce & Expertise — Design Innovation */}
       <section
         id="expertise"
-        className="print-page-break py-16 sm:py-20 print:py-10 px-6 sm:px-10 lg:px-14 print:px-6 print:min-h-[268mm] print:flex print:items-center bg-[#1C1917] text-[#FAF8F5] border-b border-[#FAF8F5]/10"
+        className="print-page-break py-16 sm:py-20 print:py-10 px-6 sm:px-10 lg:px-14 print:px-6 print:min-h-[268mm] print:flex print:items-center bg-[#104B6D] text-[#FAF8F5] border-b border-[#FAF8F5]/15"
       >
         <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 print:grid-cols-12 gap-10 lg:gap-14 print:gap-6 items-start">
           {/* Left Editorial Intro */}
           <div className="lg:col-span-5 print:col-span-5 space-y-5 lg:sticky lg:top-24">
-            <span className="inline-block text-[11px] uppercase tracking-[0.22em] text-[#D49B57] font-semibold">
+            <span className="inline-block text-[11px] uppercase tracking-[0.22em] text-[#E6C08A] font-semibold">
               Workforce &amp; Expertise
             </span>
             <h2 className="font-serif text-4xl sm:text-5xl font-medium leading-[1.08] tracking-tight">
               Design{' '}
-              <span className="italic text-[#D49B57]">Innovation</span>
+              <span className="italic text-[#E6C08A]">Innovation</span>
             </h2>
-            <p className="text-sm sm:text-base text-[#D6D3D1] leading-relaxed">
+            <p className="text-sm sm:text-base text-[#E2EEF4] leading-relaxed">
               Our structured design-to-production pipeline bridges creative direction
               and factory precision—ensuring every custom piece transitions seamlessly
               from buyer brief to export-ready batch production.
             </p>
-            <div className="pt-3 border-t border-[#FAF8F5]/15 flex items-center gap-6 text-xs text-[#A8A29E]">
+            <div className="pt-3 border-t border-[#FAF8F5]/20 flex items-center gap-6 text-xs text-[#C7DCE7]">
               <span>1:1 Fair Sketching</span>
-              <span className="text-[#D49B57]">·</span>
+              <span className="text-[#E6C08A]">·</span>
               <span>CAD Engineering</span>
-              <span className="text-[#D49B57]">·</span>
+              <span className="text-[#E6C08A]">·</span>
               <span>Sample Sign-Off</span>
             </div>
           </div>
 
           {/* Right 7-Step Hairline Pipeline */}
-          <div className="lg:col-span-7 print:col-span-7 divide-y divide-[#FAF8F5]/12 border-y border-[#FAF8F5]/12">
+          <div className="lg:col-span-7 print:col-span-7 divide-y divide-[#FAF8F5]/15 border-y border-[#FAF8F5]/15">
             {DESIGN_INNOVATION_STEPS.map((item) => (
               <div
                 key={item.step}
                 className="print-avoid-break py-4 sm:py-4.5 flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 sm:gap-6 group"
               >
                 <div className="flex items-baseline gap-4">
-                  <span className="font-serif text-xl text-[#D49B57] font-medium tabular-nums">
+                  <span className="font-serif text-xl text-[#E6C08A] font-medium tabular-nums">
                     {item.step}
                   </span>
-                  <h3 className="font-serif text-lg sm:text-xl font-medium text-[#FAF8F5] group-hover:text-[#D49B57] transition-colors">
+                  <h3 className="font-serif text-lg sm:text-xl font-medium text-[#FAF8F5] group-hover:text-[#E6C08A] transition-colors">
                     {item.title}
                   </h3>
                 </div>
-                <p className="text-xs sm:text-sm text-[#A8A29E] sm:text-right pl-9 sm:pl-0">
+                <p className="text-xs sm:text-sm text-[#C7DCE7] sm:text-right pl-9 sm:pl-0">
                   {item.detail}
                 </p>
               </div>

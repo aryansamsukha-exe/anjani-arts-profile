@@ -81,7 +81,7 @@ export function SignatureShowcase() {
               <div className="grid grid-cols-1 lg:grid-cols-12 print:grid-cols-12">
                 {/* Visual Gallery Side */}
                 <div className="lg:col-span-7 print:col-span-7 bg-[#F3EFE9]/60 p-4 sm:p-6 print:p-4 flex flex-col gap-4 print:gap-3 justify-between">
-                  <div className="rounded-sm overflow-hidden border border-[#1C1917]/10 bg-[#FAF8F5]">
+                  <div className="rounded-sm overflow-hidden border border-[#1C1917]/10 bg-white">
                     <img
                       src={
                         viewMode === 'lifestyle' && product.lifestyleImage
@@ -89,7 +89,11 @@ export function SignatureShowcase() {
                           : product.studioImages[0].src
                       }
                       alt={product.name}
-                      className="w-full h-72 sm:h-96 print:h-72 object-cover"
+                      className={`w-full h-72 sm:h-96 print:h-72 ${
+                        viewMode === 'lifestyle' && product.lifestyleImage
+                          ? 'object-cover'
+                          : 'object-contain p-3'
+                      }`}
                     />
                   </div>
 
@@ -98,12 +102,12 @@ export function SignatureShowcase() {
                     {product.studioImages.map((img) => (
                       <div
                         key={img.src}
-                        className="rounded-sm overflow-hidden border border-[#1C1917]/10 bg-[#FAF8F5]"
+                        className="rounded-sm overflow-hidden border border-[#1C1917]/10 bg-white"
                       >
                         <img
                           src={img.src}
                           alt={img.label}
-                          className="w-full h-24 sm:h-28 print:h-24 object-cover"
+                          className="w-full h-24 sm:h-28 print:h-24 object-contain p-1.5"
                         />
                       </div>
                     ))}
@@ -221,12 +225,12 @@ export function SignatureShowcase() {
                 key={item.id}
                 className="print-avoid-break flex flex-col bg-white border border-[#1C1917]/10 rounded-sm overflow-hidden shadow-sm hover:border-[#B57C3C]/50 transition-colors"
               >
-                <div className="bg-[#F3EFE9]/50 aspect-[4/3] overflow-hidden border-b border-[#1C1917]/10">
+                <div className="bg-white aspect-[4/3] overflow-hidden border-b border-[#1C1917]/10">
                   {item.image ? (
                     <img
                       src={item.image}
                       alt={item.name}
-                      className="w-full h-full object-cover"
+                      className="w-full h-full object-contain p-2"
                     />
                   ) : (
                     <div className="w-full h-full flex flex-col items-center justify-center p-5 bg-[#F3EFE9] text-[#1C1917]">

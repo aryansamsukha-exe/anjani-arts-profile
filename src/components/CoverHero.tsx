@@ -63,7 +63,7 @@ export function CoverHero() {
             <div className="relative rounded-sm overflow-hidden border border-[#1C1917]/10 shadow-xl print:shadow-none bg-[#E8E2D9]">
               <img
                 src="/images/hero-atelier.jpg"
-                alt="Anjani Arts bespoke teakwood, travertine marble, and brass chandelier living room"
+                alt="Anjani Art bespoke teakwood, travertine marble, and brass chandelier living room"
                 className="w-full h-[360px] sm:h-[460px] print:h-[520px] object-cover"
               />
               <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-[#1C1917]/80 via-[#1C1917]/30 to-transparent p-5 text-[#FAF8F5]">

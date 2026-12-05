@@ -37,7 +37,7 @@ export function SignatureShowcase() {
               Signature Furniture Range
             </span>
             <h2 className="font-serif text-3xl sm:text-5xl font-medium text-[#1C1917] leading-tight">
-              Crafted in Mango &amp; Acacia Wood
+              Crafted in Mango Wood
             </h2>
             <p className="text-sm sm:text-base text-[#57534E] leading-relaxed">
               Explore our signature dining, bedroom, storage, and accent silhouettes—crafted in
@@ -49,11 +49,10 @@ export function SignatureShowcase() {
             <button
               type="button"
               onClick={() => setViewMode('studio')}
-              className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-semibold transition-colors cursor-pointer ${
-                viewMode === 'studio'
-                  ? 'bg-[#1C1917] text-[#FAF8F5]'
-                  : 'text-[#57534E] hover:text-[#1C1917]'
-              }`}
+              className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-semibold transition-colors cursor-pointer ${viewMode === 'studio'
+                ? 'bg-[#1C1917] text-[#FAF8F5]'
+                : 'text-[#57534E] hover:text-[#1C1917]'
+                }`}
             >
               <Eye className="w-3.5 h-3.5" />
               Studio Product View
@@ -61,11 +60,10 @@ export function SignatureShowcase() {
             <button
               type="button"
               onClick={() => setViewMode('lifestyle')}
-              className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-semibold transition-colors cursor-pointer ${
-                viewMode === 'lifestyle'
-                  ? 'bg-[#1C1917] text-[#FAF8F5]'
-                  : 'text-[#57534E] hover:text-[#1C1917]'
-              }`}
+              className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-semibold transition-colors cursor-pointer ${viewMode === 'lifestyle'
+                ? 'bg-[#1C1917] text-[#FAF8F5]'
+                : 'text-[#57534E] hover:text-[#1C1917]'
+                }`}
             >
               <Sparkles className="w-3.5 h-3.5" />
               Lifestyle View
@@ -206,11 +204,10 @@ export function SignatureShowcase() {
                   key={cat}
                   type="button"
                   onClick={() => setActiveCategory(cat)}
-                  className={`px-3 py-1.5 rounded-full text-[11px] font-semibold transition-colors cursor-pointer ${
-                    activeCategory === cat
-                      ? 'bg-[#1C1917] text-[#FAF8F5]'
-                      : 'bg-white border border-[#1C1917]/15 text-[#57534E] hover:border-[#B57C3C]'
-                  }`}
+                  className={`px-3 py-1.5 rounded-full text-[11px] font-semibold transition-colors cursor-pointer ${activeCategory === cat
+                    ? 'bg-[#1C1917] text-[#FAF8F5]'
+                    : 'bg-white border border-[#1C1917]/15 text-[#57534E] hover:border-[#B57C3C]'
+                    }`}
                 >
                   {cat}
                 </button>

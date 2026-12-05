@@ -17,7 +17,7 @@ export function MaterialsSection() {
               A Dialogue of Timber, Stone, Metal &amp; Weave
             </h2>
             <p className="text-sm sm:text-base text-[#57534E] leading-relaxed">
-              Unlike single-medium workshops, Anjani Arts brings four distinct material crafts
+              Unlike single-medium workshops, Anjani Art brings four distinct material crafts
               under one roof—pairing <strong className="font-semibold text-[#1C1917]">Mango &amp; Acacia wood</strong> with{' '}
               <strong className="font-semibold text-[#1C1917]">natural stone &amp; marble</strong>,{' '}
               <strong className="font-semibold text-[#1C1917]">cast brass</strong>, and{' '}

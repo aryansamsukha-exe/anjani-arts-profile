@@ -138,7 +138,7 @@ export function ExpertiseAndGlobal() {
               <p className="text-sm sm:text-base text-[#57534E] leading-relaxed">
                 Serving discerning buyers across the <strong>United States</strong> and
                 major <strong>European markets</strong>—including the UK, Germany, France,
-                Spain, Italy, and the Netherlands—Anjani Arts delivers handcrafted
+                Spain, Italy, and the Netherlands—Anjani Art delivers handcrafted
                 furniture, lighting, and decor from our Indian manufacturing hub to homes
                 and hospitality spaces worldwide.
               </p>
@@ -151,7 +151,7 @@ export function ExpertiseAndGlobal() {
               viewBox="0 0 960 440"
               className="w-full h-auto max-h-[420px]"
               role="img"
-              aria-label="World map highlighting Anjani Arts customers in the USA and major European countries exported from India"
+              aria-label="World map highlighting Anjani Art customers in the USA and major European countries exported from India"
             >
               {/* Country Polygons */}
               <g>

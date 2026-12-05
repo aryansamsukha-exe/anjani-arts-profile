@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --color-alabaster: #FAF8F5;
+  --color-espresso: #1C1917;
+  --color-brass: #B57C3C;
+  --color-stone-warm: #E8E2D9;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4, .font-editorial {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Brochure / PDF Preview mode on screen */
+.brochure-mode {
+  background-color: #E5E0D8;
+  padding-top: 5.5rem;
+  padding-bottom: 4rem;
+}
+
+.brochure-mode .brochure-sheet {
+  max-width: 210mm;
+  margin: 0 auto 2rem auto;
+  background-color: #FAF8F5;
+  box-shadow: 0 20px 50px -12px rgba(28, 25, 23, 0.22);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+/* Print & PDF Export Stylesheet */
+@page {
+  size: A4 portrait;
+  margin: 10mm 11mm;
+}
+
+@media print {
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  html, body {
+    background: #FAF8F5 !important;
+    color: #1C1917 !important;
+    font-size: 10.5pt;
+    line-height: 1.5;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .brochure-mode {
+    background: #FAF8F5 !important;
+    padding: 0 !important;
+  }
+
+  .brochure-mode .brochure-sheet {
+    max-width: 100% !important;
+    margin: 0 !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+  }
+
+  .print-page-break {
+    break-after: page;
+    page-break-after: always;
+  }
+
+  .print-avoid-break {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  a {
+    text-decoration: none !important;
+    color: inherit !important;
+  }
+}

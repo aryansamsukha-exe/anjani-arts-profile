@@ -30,7 +30,7 @@ export function AboutSection() {
           <div className="relative rounded-sm overflow-hidden border border-[#1C1917]/12 bg-[#E8E2D9] shadow-lg print:shadow-none">
             <img
               src="/images/factory-craftsman.jpg"
-              alt="Anjani Arts craftsperson shaping solid hardwood in our in-house factory"
+              alt="Anjani Art craftsperson shaping solid hardwood in our in-house factory"
               className="w-full h-[380px] sm:h-[480px] print:h-[380px] object-cover"
             />
             <div className="absolute bottom-4 left-4 right-4 sm:right-auto bg-[#1C1917]/90 backdrop-blur-sm text-[#FAF8F5] px-4 py-3 rounded-sm border border-[#FAF8F5]/10">

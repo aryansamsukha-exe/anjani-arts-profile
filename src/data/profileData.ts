@@ -66,16 +66,16 @@ export interface LightingDecorItem {
 }
 
 export const COMPANY_PROFILE = {
-  brandName: 'Anjani Arts',
+  brandName: 'Anjani Art',
   tagline: 'Bespoke Furniture, Sculptural Lighting & Curated Decor',
   subtitle:
     'Crafting timeless interiors through the marriage of Mango & Acacia hardwoods, natural stone, handwoven cane, and cast brass.',
   established: 'In-House Factory',
   editionLabel: 'Corporate & Trade Profile · 2026 Edition',
   aboutMottoLine1: 'INSPIRED BY NATURE,',
-  aboutMottoLine2: 'CRAFTED BY ANJANI ARTS',
+  aboutMottoLine2: 'CRAFTED BY ANJANI ART',
   aboutMinimalCopy:
-    'Anjani Arts is a premier design and manufacturing house for bespoke furniture, lighting, and decor. From in-house timber seasoning and new product development to precision joinery, polishing, finishing, and packing, we deliver end-to-end craftsmanship under one roof.',
+    'Anjani Art is a premier design and manufacturing house for bespoke furniture, lighting, and decor. From in-house timber seasoning and new product development to precision joinery, polishing, finishing, and packing, we deliver end-to-end craftsmanship under one roof.',
   mission:
     'To elevate everyday spaces with heirloom-grade furniture, warm ambient lighting, and honest natural materials built to age with grace.',
   vision:
@@ -87,13 +87,13 @@ export const COMPANY_PROFILE = {
     { value: '18–45 Days', label: 'Custom Production Cycle' },
   ],
   contact: {
-    studioName: 'Anjani Arts Design Studio & Workshop',
+    studioName: 'Anjani Art Design Studio & Workshop',
     addressLine1: 'Plot 24, Artisans Industrial Enclave, Sitapura / Mansarovar',
     addressLine2: 'Jodhpur, Rajasthan 342012, India',
     phone: '+91 98290 22643',
     email: 'anjaneyaart@gmail.com',
-    website: 'www.theanjaniarts.com',
-    instagram: '@anjaniarts.studio',
+    website: 'theanjaniart.com',
+    instagram: '@anjaniart_india',
     hours: 'Mon – Sat · 10:00 AM – 7:00 PM IST',
   },
 };
@@ -195,9 +195,9 @@ export const COLLECTIONS: CollectionCategory[] = [
 export const PROCESS_OVERVIEW = {
   eyebrow: 'OUR PROCESS',
   heading: 'From idea to finished piece',
-  lead: 'Anjani Arts develops furniture, lighting and décor through considered design and skilled making.',
+  lead: 'Anjani Art develops furniture, lighting and décor through considered design and skilled making.',
   heroImage: '/images/process-hero.jpg',
-  heroAlt: 'Sunlit solid wood dining table, woven chairs, and sculptural dome pendant by Anjani Arts',
+  heroAlt: 'Sunlit solid wood dining table, woven chairs, and sculptural dome pendant by Anjani Art',
 };
 
 export const PROCESS_STEPS: ProcessStep[] = [
